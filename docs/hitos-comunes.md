@@ -41,7 +41,7 @@ Orden y criterios de cada hito: `plan.md`. Requisitos: `spec.md`.
 
 **Requisitos:** RF26, RNF04, RNF06, RNF08, RNF09, RNF12, RNF13
 
-- [ ] Repositorio en GitHub con `main` y `develop` protegidas (Pull Request obligatorio con una revisión) y plantilla de PR
+- [ ] Repositorio en GitHub con `main` y `develop` protegidas (Pull Request obligatorio con al menos una revisión; los cambios comunes, con dos, según la regla de arriba) y plantilla de PR
 - [ ] Integración continua (lint y pruebas) en cada Pull Request a `develop` y a `main`
 - [ ] `frontend/`: Angular + Tailwind CSS + Transloco con `es.json` y `en.json` y selector de idioma
 - [ ] `frontend/`: rutas por área (acceso, administración, profesorado, alumnado, perfil) con carga diferida
@@ -135,7 +135,7 @@ Frontend:
 
 ## HC-07 · Integración de H1 · H1
 
-- [ ] Unir las ramas de M1 y resolver conflictos
+- [ ] Comprobar que todas las tareas de M1 están unidas en `develop`
 - [ ] Flujo completo en el VPS: registro con CAPTCHA → correo → verificación → login (correo y Google) → perfil → cambio de rol → logout
 - [ ] Probar en Chrome, Firefox, Edge y Safari, escritorio y móvil (RNF07)
 - [ ] Actualizar estado en `plan.md`
@@ -144,7 +144,7 @@ Frontend:
 
 ## HC-08 · Integración de H2 · H2
 
-- [ ] Unir las ramas de M2 y M3
+- [ ] Comprobar que todas las tareas de M2 y M3 están unidas en `develop`
 - [ ] Flujo completo en el VPS: admin crea asignatura y grupo → asigna profesor → matricula alumnos → profesor crea tarea → alumno entrega y sustituye → profesor ve el seguimiento, descarga y califica → alumno ve la nota
 - [ ] Comprobar que nadie accede a grupos o tareas ajenos
 - [ ] Probar en navegadores y móvil (RNF07)
@@ -154,7 +154,7 @@ Frontend:
 
 ## HC-09 · Integración de H3 · H3
 
-- [ ] Unir las ramas de M4
+- [ ] Comprobar que todas las tareas de M4 están unidas en `develop`
 - [ ] Flujo completo en el VPS: admin ve el importe en euros y en su moneda → paga con Stripe en modo pruebas → el webhook confirma → la contratación se activa → llega el correo
 - [ ] Comprobar también un pago fallido: iniciar un pago, no completarlo y hacer caducar la sesión con la CLI (`stripe checkout sessions expire <id>`)
 - [ ] Revisar con el anexo de requisitos mínimos de la propuesta que todas las funcionalidades P1 existen

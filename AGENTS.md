@@ -127,10 +127,14 @@ Cuando una tarea cite un requisito (por ejemplo, «RF15»), lee antes su apartad
 
 ## Git
 
-- Ramas: `main` tiene solo versiones terminadas; `develop` es la rama de trabajo. Nunca hagas push directo a ninguna de las dos.
-- Crea cada rama de tarea desde `develop` actualizada (`feature/<modulo>-<descripcion>` o `fix/<descripcion>`) y abre el Pull Request contra `develop`. `develop` solo se une a `main` al cerrar una etapa del plan.
-- Commits con Conventional Commits: `feat:`, `fix:`, `docs:`, `test:`, `refactor:`, `chore:`. Cita el requisito si lo hay: `feat(tareas): entrega de archivos (RF15)`.
+Los commits, las subidas y los Pull Request los hacen las personas del equipo, no la IA.
+
+- **No hagas** `git commit`, `git push`, `git merge` ni cambies de rama. Tu trabajo es modificar archivos; la persona revisa los cambios y hace el commit.
+- Trabaja sobre la rama en la que esté el proyecto cuando te abran (la rama personal de quien te usa).
+- Si te piden un mensaje de commit, propónlo con Conventional Commits (`feat:`, `fix:`, `docs:`, `test:`, `refactor:`, `chore:`) citando la tarea o el requisito: `feat(tareas): entrega de archivos (HI-10)`.
 - No modifiques archivos ajenos a la tarea.
+
+Para tu contexto, así trabaja el equipo: cada persona tiene su rama, creada desde `develop`; al terminar cada tarea abre un Pull Request hacia `develop`; y una persona encargada pasa `develop` a `main` al cerrar cada etapa del plan.
 
 ## Definición de terminado
 

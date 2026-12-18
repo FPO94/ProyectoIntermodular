@@ -82,3 +82,5 @@ Despliegues cloud, en orden: 3 híbrido ──► 4 PaaS con CI/CD ──► 5 s
 | Seguridad del login con Google (D05), caché de divisas en fin de semana (D21), Checkout con caducidad y URLs de vuelta (D22), limpieza de subidas sin confirmar (D13), dominio y certificados, HTTPS hasta el balanceador, NAT Gateway en serverless, puerto 587 para el correo, archivos de docker-compose, seed de demo y orden de rutas en NestJS | Revisión completa para evitar fallos al programar y desplegar |
 | Se elimina `CLAUDE.md`: `AGENTS.md` es el único archivo de instrucciones para todas las IA | Un solo archivo que mantener |
 | Flujo de ramas: `develop` para el trabajo diario y `main` solo para versiones terminadas | Es como trabaja el equipo en GitHub |
+| Cada persona trabaja en su rama personal, creada desde `develop`; un Pull Request por tarea hacia `develop` | Forma de trabajo elegida por el equipo |
+| La IA no hace commits, subidas ni Pull Request; solo modifica archivos. Una persona encargada pasa `develop` a `main` | Forma de trabajo del equipo |
