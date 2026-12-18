@@ -9,7 +9,7 @@ Proyecto intermodular de 2º DAW, IES San Vicente, curso 2026-2027.
 
 - `docs/spec.md` → **qué** hace la aplicación: requisitos RF01–RF27 y RNF01–RNF17, permisos, modelo de datos, despliegues, decisiones D01–D25 (apartado 11), contrato de la API (apartado 12) y variables de entorno (apartado 13). Es la fuente de verdad.
 - `docs/plan.md` → hitos y su orden.
-- `docs/hitos-comunes.md` y `docs/hitos-independientes.md` → tareas concretas de cada hito.
+- `docs/tareas.md` → todas las tareas (T01–T32), por etapa y en orden, con sus pasos.
 
 Cuando una tarea cite un requisito (por ejemplo, «RF15»), lee antes su apartado en `docs/spec.md` y cumple todos sus criterios de aceptación.
 
@@ -33,7 +33,7 @@ Cuando una tarea cite un requisito (por ejemplo, «RF15»), lee antes su apartad
 ├── docker-compose.prod.yml  # producción (despliegues 1, 1b y 3)
 ├── docker-compose.1b.yml    # variante 1b: backend solo en 127.0.0.1:3000
 ├── .env.example
-├── docs/                    # spec, plan, hitos, manuales
+├── docs/                    # spec, plan, tareas, manuales
 ├── frontend/                # Angular
 │   └── src/
 │       ├── app/core/        # auth, interceptor, guards
@@ -131,7 +131,7 @@ Los commits, las subidas y los Pull Request los hacen las personas del equipo, n
 
 - **No hagas** `git commit`, `git push`, `git merge` ni cambies de rama. Tu trabajo es modificar archivos; la persona revisa los cambios y hace el commit.
 - Trabaja sobre la rama en la que esté el proyecto cuando te abran (la rama personal de quien te usa).
-- Si te piden un mensaje de commit, propónlo con Conventional Commits (`feat:`, `fix:`, `docs:`, `test:`, `refactor:`, `chore:`) citando la tarea o el requisito: `feat(tareas): entrega de archivos (HI-10)`.
+- Si te piden un mensaje de commit, propónlo con Conventional Commits (`feat:`, `fix:`, `docs:`, `test:`, `refactor:`, `chore:`) citando la tarea o el requisito: `feat(tareas): entrega de archivos (T17)`.
 - No modifiques archivos ajenos a la tarea.
 
 Para tu contexto, así trabaja el equipo: cada persona tiene su rama, creada desde `develop`; al terminar cada tarea abre un Pull Request hacia `develop`; y una persona encargada pasa `develop` a `main` al cerrar cada etapa del plan.
@@ -144,4 +144,4 @@ Una tarea está terminada cuando:
 3. Los textos están en español e inglés.
 4. Funciona en móvil y escritorio.
 5. Si cambia un requisito, un endpoint o el modelo de datos, `docs/spec.md` está actualizado en el mismo PR.
-6. Las casillas del hito correspondiente están marcadas.
+6. Las casillas de la tarea en `docs/tareas.md` están marcadas y su estado es «Hecho».

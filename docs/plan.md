@@ -1,9 +1,7 @@
 # EduHub – Plan del proyecto
 
 Lista de hitos en el orden en que se hacen, con lo que tiene que funcionar para cerrar cada uno.
-Las tareas concretas están en:
-- `hitos-comunes.md` (HC): trabajo compartido del que dependen los demás.
-- `hitos-independientes.md` (HI): trabajo que cada persona hace en paralelo.
+Las tareas concretas de cada hito (T01–T32), en orden y marcadas como «Entre todos» o «Una persona», están en `tareas.md`.
 
 Requisitos (RF, RNF): `spec.md`.
 
@@ -20,12 +18,12 @@ Requisitos (RF, RNF): `spec.md`.
 
 | Hito | Nombre | Qué tiene que funcionar para cerrarlo | Tareas | Estado |
 | --- | --- | --- | --- | --- |
-| **H0** | Análisis, diseño y base técnica | Análisis y diseño completos (requisitos, casos de uso, modelo de datos, arquitectura, prototipos y contrato de la API). Repositorio con Docker Compose, CI e i18n funcionando. | HC-01, HC-02, HC-03 | En curso |
-| **H1** | Acceso completo desplegado en el VPS | M1 completo (RF01–RF07) funcionando en el despliegue 1 y en su variante 1b (EC2 con Docker Compose, Nginx y HTTPS). | HC-04, HC-05, HC-06, HC-07 · HI-01 a HI-05 | Pendiente |
-| **H2** | Ciclo completo de una tarea | M2 y M3 (RF08–RF20): el admin organiza grupos, el profesor crea la tarea, el alumno entrega y el profesor califica. | HC-08 · HI-06 a HI-12 | Pendiente |
-| **H3** | Funcionalidades P1 completas | M4 (RF21–RF25) con Stripe en modo pruebas y Frankfurter. Despliegue 2 (Apache y Passenger) funcionando. | HC-09 · HI-13 a HI-16 | Pendiente |
-| **H4** | Todo el P1 desplegado, probado y documentado | Despliegues 3, 4 y 5 (cada uno con su prueba de humo), valoración de infraestructuras, investigación de IA, sostenibilidad, pruebas en CI, manual de usuario y manual técnico. **Criterio de cierre del proyecto.** | HC-10 · HI-17 a HI-21 | Pendiente |
-| **H5** | Entrega y defensa | Corrección final, memoria entregada y presentación ensayada. | HC-11 | Pendiente |
+| **H0** | Análisis, diseño y base técnica | Análisis y diseño completos (requisitos, casos de uso, modelo de datos, arquitectura, prototipos y contrato de la API). Repositorio con Docker Compose, CI e i18n funcionando. | T01 a T03 | En curso |
+| **H1** | Acceso completo desplegado en el VPS | M1 completo (RF01–RF07) funcionando en el despliegue 1 y en su variante 1b (EC2 con Docker Compose, Nginx y HTTPS). | T04 a T12 | Pendiente |
+| **H2** | Ciclo completo de una tarea | M2 y M3 (RF08–RF20): el admin organiza grupos, el profesor crea la tarea, el alumno entrega y el profesor califica. | T13 a T20 | Pendiente |
+| **H3** | Funcionalidades P1 completas | M4 (RF21–RF25) con Stripe en modo pruebas y Frankfurter. Despliegue 2 (Apache y Passenger) funcionando. | T21 a T25 | Pendiente |
+| **H4** | Todo el P1 desplegado, probado y documentado | Despliegues 3, 4 y 5 (cada uno con su prueba de humo), valoración de infraestructuras, investigación de IA, sostenibilidad, pruebas en CI, manual de usuario y manual técnico. **Criterio de cierre del proyecto.** | T26 a T31 | Pendiente |
+| **H5** | Entrega y defensa | Corrección final, memoria entregada y presentación ensayada. | T32 | Pendiente |
 
 Fases de la propuesta incluidas en cada hito:
 
@@ -57,16 +55,16 @@ Despliegues cloud, en orden: 3 híbrido ──► 4 PaaS con CI/CD ──► 5 s
 ```
 
 - H1 necesita el repositorio, el esquema de base de datos y la base técnica (H0).
-- M2, M3 y M4 necesitan la autenticación y los guards de rol (HC-04).
+- M2, M3 y M4 necesitan la autenticación y los guards de rol (T04).
 - M3 necesita grupos, profesores asignados y alumnos matriculados (M2).
-- Los despliegues 3, 4 y 5 necesitan el almacenamiento en S3 (HC-05) y se hacen en orden, porque cada uno reutiliza lo del anterior.
+- Los despliegues 3, 4 y 5 necesitan el almacenamiento en S3 (T05) y se hacen en orden, porque cada uno reutiliza lo del anterior.
 - La valoración de infraestructuras necesita los datos reales de los cinco despliegues.
 
 ## Riesgos
 
 | Riesgo | Qué hacemos |
 | --- | --- |
-| Un retraso en M1 bloquea a todos | HC-04 (núcleo de autenticación) es lo primero; mientras, se trabaja con usuarios del seed. |
+| Un retraso en M1 bloquea a todos | T04 (núcleo de autenticación) es lo primero; mientras, se trabaja con usuarios del seed. |
 | Una sola persona sabe hacer una parte | Cada tarea tiene un revisor distinto del responsable. |
 | Se acaban los créditos de AWS | Apagar cada entorno cloud tras validarlo y documentarlo; levantarlo de nuevo con el manual. |
 | Límites de los planes gratuitos (Stripe test, Turnstile, SMTP) | Usar Mailpit en desarrollo y los modos de prueba de cada servicio. |
@@ -84,3 +82,4 @@ Despliegues cloud, en orden: 3 híbrido ──► 4 PaaS con CI/CD ──► 5 s
 | Flujo de ramas: `develop` para el trabajo diario y `main` solo para versiones terminadas | Es como trabaja el equipo en GitHub |
 | Cada persona trabaja en su rama personal, creada desde `develop`; un Pull Request por tarea hacia `develop` | Forma de trabajo elegida por el equipo |
 | La IA no hace commits, subidas ni Pull Request; solo modifica archivos. Una persona encargada pasa `develop` a `main` | Forma de trabajo del equipo |
+| `hitos-comunes.md` y `hitos-independientes.md` se juntan en `tareas.md`, con las tareas numeradas T01–T32 por etapa | Leer las tareas en orden, en un solo archivo |

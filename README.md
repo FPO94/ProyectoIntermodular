@@ -7,8 +7,7 @@ Plataforma educativa para gestionar tareas, entregas y calificaciones. Proyecto 
 - `AGENTS.md`: normas para la IA; la IA lo lee sola.
 - `docs/spec.md`: cómo funciona la aplicación.
 - `docs/plan.md`: las etapas del proyecto en orden.
-- `docs/hitos-comunes.md`: tareas que hacemos entre todos.
-- `docs/hitos-independientes.md`: tareas de cada uno.
+- `docs/tareas.md`: todas las tareas, por etapa y en orden.
 
 ## 2. Cómo se conectan
 
@@ -21,7 +20,7 @@ El plan lleva a las tareas, cada tarea indica qué cumplir de `spec.md`, y la IA
  docs/plan.md                    AGENTS.md
       │ divide cada etapa en tareas   │
       ▼                              │
- docs/hitos-*.md  ◄──── consulta ────┤
+ docs/tareas.md   ◄──── consulta ────┤
       │ cada tarea remite a sus apartados
       ▼                              │
  docs/spec.md     ◄──── consulta ────┘
@@ -35,10 +34,10 @@ El plan lleva a las tareas, cada tarea indica qué cumplir de `spec.md`, y la IA
 
 ## 4. En cada tarea
 
-1. Elige una tarea de los archivos de hitos y avisa al equipo de que la coges.
+1. Elige en `docs/tareas.md` una tarea de la etapa actual y avisa al equipo de que la coges.
 2. Antes de empezar, actualiza tu rama con lo último que haya en `develop`.
-3. Pídele a la IA que haga la tarea («Haz la tarea HI-10 según docs/spec.md») y revisa lo que haga.
-4. Cuando funcione, marca la tarea como hecha en su archivo de hitos.
+3. Pídele a la IA que haga la tarea («Haz la tarea T17 según docs/spec.md») y revisa lo que haga.
+4. Cuando funcione, marca la tarea como hecha en `docs/tareas.md`.
 5. Sube los cambios a tu rama.
 6. Pide en GitHub que tu rama se una a `develop` (Pull Request).
 7. Un compañero lo revisa y, si está bien, lo une.
