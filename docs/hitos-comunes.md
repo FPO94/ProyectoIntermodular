@@ -41,7 +41,8 @@ Orden y criterios de cada hito: `plan.md`. Requisitos: `spec.md`.
 
 **Requisitos:** RF26, RNF04, RNF06, RNF08, RNF09, RNF12, RNF13
 
-- [ ] Repositorio en GitHub con `main` protegida, PR obligatorio y plantilla de PR
+- [ ] Repositorio en GitHub con `main` y `develop` protegidas (Pull Request obligatorio con una revisión) y plantilla de PR
+- [ ] Integración continua (lint y pruebas) en cada Pull Request a `develop` y a `main`
 - [ ] `frontend/`: Angular + Tailwind CSS + Transloco con `es.json` y `en.json` y selector de idioma
 - [ ] `frontend/`: rutas por área (acceso, administración, profesorado, alumnado, perfil) con carga diferida
 - [ ] `frontend/`: llamadas a la API siempre con rutas relativas `/api/...`; en desarrollo, proxy de Angular hacia `localhost:3000`
@@ -52,7 +53,6 @@ Orden y criterios de cada hito: `plan.md`. Requisitos: `spec.md`.
 - [ ] `docker-compose.yml` de desarrollo: PostgreSQL, PostgreSQL de pruebas y Mailpit
 - [ ] Base de datos de pruebas separada (`.env.test`): el script `test:e2e` carga `.env.test`, aplica las migraciones y vacía y siembra la base antes de ejecutar; la CI la levanta como servicio de PostgreSQL
 - [ ] ESLint y Prettier en los dos proyectos
-- [ ] GitHub Actions: lint y pruebas en cada PR
 - [ ] `.env.example` con todas las variables de `spec.md`, apartado 13 (sin valores reales)
 - [ ] `AGENTS.md` con comandos reales y estructura real (es el único archivo de instrucciones para IA)
 - [ ] Quien use Claude Code, con la versión 2.1.277 o posterior: sin `CLAUDE.md`, las versiones anteriores no leen `AGENTS.md`. Comprobarlo preguntándole al empezar «¿qué normas tienes para este proyecto?»

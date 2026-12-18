@@ -177,7 +177,7 @@ Cada despliegue incluye la configuración de servicios externos de `spec.md`, ap
 - [ ] Base de datos en RDS PostgreSQL; archivos en S3 con permisos dados por el rol de la instancia
 - [ ] Balanceador con escucha HTTPS y certificado de AWS Certificate Manager para un subdominio propio
 - [ ] Frontend en S3 + CloudFront, con `/api/*` hacia el balanceador por HTTPS (misma configuración que el despliegue 3)
-- [ ] GitHub Actions al integrar en `main`: pruebas, `prisma migrate deploy`, despliegue del backend y subida del frontend a S3 con invalidación de CloudFront
+- [ ] GitHub Actions al integrar en `main` (al cerrar una etapa): pruebas, `prisma migrate deploy`, despliegue del backend y subida del frontend a S3 con invalidación de CloudFront
 - [ ] Probar el autoescalado con una prueba de carga y registrar cuántas instancias se levantan
 - [ ] Prueba de humo y guía en el manual técnico
 

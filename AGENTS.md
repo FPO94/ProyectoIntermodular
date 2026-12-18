@@ -127,7 +127,8 @@ Cuando una tarea cite un requisito (por ejemplo, «RF15»), lee antes su apartad
 
 ## Git
 
-- Nunca hagas push directo a `main`. Trabaja en ramas `feature/<modulo>-<descripcion>` o `fix/<descripcion>` y abre PR.
+- Ramas: `main` tiene solo versiones terminadas; `develop` es la rama de trabajo. Nunca hagas push directo a ninguna de las dos.
+- Crea cada rama de tarea desde `develop` actualizada (`feature/<modulo>-<descripcion>` o `fix/<descripcion>`) y abre el Pull Request contra `develop`. `develop` solo se une a `main` al cerrar una etapa del plan.
 - Commits con Conventional Commits: `feat:`, `fix:`, `docs:`, `test:`, `refactor:`, `chore:`. Cita el requisito si lo hay: `feat(tareas): entrega de archivos (RF15)`.
 - No modifiques archivos ajenos a la tarea.
 
