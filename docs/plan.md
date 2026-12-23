@@ -1,5 +1,6 @@
 # EduHub – Plan del proyecto
 
+<!-- No creo que la IA entienda claramente una persona, entre todos, a la vez -->
 Lista de hitos en el orden en que se hacen, con lo que tiene que funcionar para cerrar cada uno.
 Las tareas concretas de cada hito (T01–T32), en orden y marcadas como «Entre todos» o «Una persona», están en `tareas.md`.
 
