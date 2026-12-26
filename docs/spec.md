@@ -6,6 +6,8 @@
 > Los identificadores (RF, RNF) son los del documento de análisis: no se renumeran.
 > Las decisiones que completan los requisitos (D01–D25) están en el apartado 11 y el contrato de la API en el 12.
 
+<!-- Propuesta de Sergio: dividir este archivo por módulos (SDD). Yo lo mantendría todo en un solo archivo para que la IA tenga todo el contexto y las funcionalidades no se pisen. Decidir en la reunión. -->
+
 ## 1. Visión
 
 EduHub es una aplicación web para **un único centro educativo** que reúne en un solo lugar la organización de asignaturas y grupos y el ciclo completo de una tarea: publicación, entrega y calificación. Incluye además un módulo de contratación y pago en modo de pruebas con consulta de tipos de cambio.
