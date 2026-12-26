@@ -13,9 +13,22 @@ Proyecto intermodular de 2º DAW, IES San Vicente, curso 2026-2027.
 
 Cuando una tarea cite un requisito (por ejemplo, «RF15»), lee antes su apartado en `docs/spec.md` y cumple todos sus criterios de aceptación.
 
+<!-- COMENTARIO: la IA solo lee el apartado citado y puede no tener en cuenta el resto del proyecto, de modo que unas funcionalidades pisen a otras.
+CAMBIAR:
+Cuando una tarea cite un requisito (por ejemplo, «RF15»), lee antes su apartado en `docs/spec.md` y cumple todos sus criterios de aceptación.
+POR:
+Antes de empezar cualquier tarea, lee `docs/spec.md` completo para tener en cuenta todo el proyecto y no romper otras funcionalidades. Después, cumple todos los criterios de aceptación de los requisitos (RF) y las decisiones (D) que cite la tarea.
+-->
+
 ## Stack
 
 - **Frontend:** Angular, TypeScript, Tailwind CSS, Transloco (es/en), pipes de Angular para fechas y monedas.
+- 
+  <!-- Propuesta de Sergio: no se dice cómo pasar el prototipo de Figma a código. Antes, comprobar si nuestro plan de Figma permite usar Figma MCP.
+AÑADIR DESPUÉS DE ESTA LÍNEA:
+- **Diseño:** prototipo en Figma. Si tienes acceso a Figma MCP, úsalo para leer las pantallas, componentes y estilos del prototipo al implementar el frontend; si no, pide capturas de las pantallas. Adapta siempre el resultado a Angular y Tailwind.
+-->
+  
 - **Backend:** Node.js, NestJS, TypeScript, Passport (JWT y Google OAuth), argon2, class-validator.
 - **Base de datos:** PostgreSQL con Prisma ORM.
 - **Servicios externos:** Google Identity (OAuth 2.0 / OIDC), Cloudflare Turnstile, Stripe Checkout (modo pruebas), Frankfurter, Nodemailer con SMTP (Mailpit en desarrollo).
@@ -25,6 +38,12 @@ Cuando una tarea cite un requisito (por ejemplo, «RF15»), lee antes su apartad
 ## Estructura del repositorio
 
 > Si la estructura cambia, actualiza esta sección en el mismo PR.
+<!-- Propuesta de Sergio: la IA puede creer que todas estas carpetas ya existen.
+CAMBIAR:
+> Si la estructura cambia, actualiza esta sección en el mismo PR.
+POR:
+> Es la estructura objetivo del proyecto: puede que algunas carpetas y archivos todavía no existan. Comprueba qué hay realmente en el repositorio antes de dar nada por hecho. Si tu trabajo crea, mueve o borra carpetas, actualiza esta sección para que refleje cómo queda el repositorio.
+-->
 
 ```text
 /
@@ -79,6 +98,14 @@ Cuando una tarea cite un requisito (por ejemplo, «RF15»), lee antes su apartad
 - Si algo no está definido en `docs/spec.md`, pregunta antes de decidir. No cambies una decisión D01–D25 por tu cuenta.
 - Los endpoints, sus rutas y sus códigos de error son los del apartado 12 de `docs/spec.md`. No inventes rutas nuevas.
 - Antes de un cambio que toque varios módulos o el `schema.prisma`, propón un plan breve y espera confirmación.
+
+<!-- Propuesta de Sergio: «ni IA» puede entenderse como que no se pueden usar asistentes de IA para programar.
+CAMBIAR:
+- **No** implementes P2, P3 ni IA por iniciativa propia, aunque parezcan mejoras pequeñas.
+POR:
+- **No** implementes P2, P3 ni funciones de IA dentro de EduHub (generador de actividades, asistente de dudas) por iniciativa propia, aunque parezcan mejoras pequeñas. Usar asistentes de IA para programar, probar y documentar sí está permitido.
+(El resto de la línea, desde «Ejemplos de P2», se queda igual.)
+-->
 
 ## Nombres
 
