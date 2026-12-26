@@ -1,6 +1,9 @@
 # EduHub – Plan del proyecto
 
-<!-- No creo que la IA entienda claramente una persona, entre todos, a la vez -->
+<!-- No creo que la IA entienda claramente una persona, entre todos, a la vez 
+Cambiar: Las tareas concretas de cada hito (T01–T32), en orden y marcadas como «Entre todos» o «Una persona», están en `tareas.md`.
+Por: Las tareas concretas de cada hito (T01–T32) están en `tareas.md`, en orden y marcadas como «Entre todos» o «Una persona». Qué significa «Entre todos» y «Una persona» se explica en el apartado «Cómo leer este archivo» de `tareas.md`.-->
+
 Lista de hitos en el orden en que se hacen, con lo que tiene que funcionar para cerrar cada uno.
 Las tareas concretas de cada hito (T01–T32), en orden y marcadas como «Entre todos» o «Una persona», están en `tareas.md`.
 
